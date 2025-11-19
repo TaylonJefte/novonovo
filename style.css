@@ -1,0 +1,220 @@
+* {
+    padding: 0;
+    margin: 0;
+
+}
+
+
+body {
+    background-color: #1a1a1a;
+    /* Mudar a cor de fundo */
+}
+
+li a {
+    text-decoration: none;
+    /*Remover o sublinhado */
+    font-size: 20px;
+    /*Tamanho da fonte */
+    color: rgb(255, 255, 255);
+    padding: 20px;
+    /*separa os titulos*/
+}
+
+li {
+    list-style: none;
+    /*Remover formataçao da lista */
+
+}
+
+#logo {
+    height: 90px;
+    /*altura */
+    width: 140px;
+    /*largura */
+}
+
+ul {
+    display: flex;
+    /*indica a propriedade FlexBox */
+    flex-direction: row;
+    /*colocar os elelmentos na horizontal ou na vertical */
+
+}
+
+.menu {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+
+.caixa-img-logo {
+    height: 90px;
+    width: 90px;
+}
+
+.bi {
+    font-size: 30px;
+    color: antiquewhite;
+
+}
+
+
+.banner {
+    background-image: url("./assets/bannercontrole.png");
+    /* imagem para o fundo*/
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 550px;
+    width: 1000px;
+    border-radius: 15px;
+    align-items: center;
+    display: flex;
+    ;
+
+
+}
+
+.texto-banner {
+    font-size: 20px;
+    /*tamanho do titulo*/
+    color: #ffffff;
+    justify-content: space-around;
+
+}
+
+.btn-menu {
+    width: 175px;
+    height: 45px;
+    border-radius: 35px;
+    /*borda do botao*/
+    background-color: #333333;
+    /*cor do botao*/
+    color: #ffffff;
+    font-weight: bold;
+    /*fonte do botao*/
+    border: none;
+    /*remove a borda*/
+    margin-top: 25px;
+}
+
+.caixa-texto-banner {
+    width: 220px;
+    padding: 35px;
+    /*espaçamento interno*
+    display: flex;/*propriedade flexbox*/
+    align-items: center;
+    flex-direction: column;
+
+
+}
+
+
+.section-center {
+    display: flex;
+    justify-content: center;
+}
+
+.estrutura-titulo {
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.Produtos {
+    height: 350px;
+    width: 190px;
+}
+
+.valor {
+    font-size: 30px;
+    color: #ffffff;
+}
+
+.cores {
+    height: 10px;
+    width: 10px;
+    border-radius: 100%;
+}
+
+.vermelho {
+    background-color: red
+}
+
+.azul {
+    background-color: blue;
+}
+
+.laranja {
+    background-color: orange;
+}
+
+.preto {
+    background-color: black;
+}
+
+.caixa-cores {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    width: 100px;
+
+}
+.caroussel{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 15px;
+   
+}
+.banner-segundo{
+    background-image: url("./assets/x-box.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 550px;
+    width: 1000px;
+    display: flex;
+    border-radius: 25px;
+    align-items: start;
+    justify-content: end;
+ 
+}
+ .texto-banner2{
+    font-size: 30px;  
+    color: #ffffff;
+    
+    
+ }
+ .section-center{
+    display: flex;
+    justify-content: center;
+   
+
+ }
+ .btn-menu2{
+    width: px;
+    height: 30px;
+    border-radius: 35px;
+    /*borda do botao*/
+    background-color: #333333;
+    /*cor do botao*/
+    color: #ffffff;
+    font-weight: bold;
+    /*fonte do botao*/
+    border: none;
+    /*remove a borda*/
+    margin-top: 25px;
+
+ }
+.caixa-xbox{
+    display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+
+}
+ 
